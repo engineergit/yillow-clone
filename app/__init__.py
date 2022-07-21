@@ -20,6 +20,8 @@ from .seeds import seed_commands
 
 from .config import Config
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Setup login manager
